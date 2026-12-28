@@ -100,7 +100,7 @@
 
         <orchestrator.version>6.4.3.4676</orchestrator.version>
 
-        <logback.version>1.6.5</logback.version>
+        <logback.version>1.6.8</logback.version>
 
         <data-url-handler.version>0.0.1</data-url-handler.version>
 
